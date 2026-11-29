@@ -1,33 +1,33 @@
 {
-  "version": "0.1.17",
-  "date": "2026-11-24",
+  "version": "0.1.18",
+  "date": "2026-11-29",
   "requires_original": true,
   "builds": {
     "windows": {
       "file": "ToonCar-windows-x86_64.zip",
-      "url": "https://github.com/pangadula/tooncar-remake/releases/download/v0.1.17/ToonCar-windows-x86_64.zip",
-      "bytes": 16358967,
-      "sha256": "0c6c9f3fb861fa7d3fb263973b9a5c80dc4cdf0f621944230ccd7beddc899794"
+      "url": "https://github.com/pangadula/tooncar-remake/releases/download/v0.1.18/ToonCar-windows-x86_64.zip",
+      "bytes": 16368944,
+      "sha256": "1e88be118aa317215a0095d756563614542ebc033226f23a63733ff9e9c4a1ce"
     },
     "linux": {
       "file": "ToonCar-linux-x86_64.tar.gz",
-      "url": "https://github.com/pangadula/tooncar-remake/releases/download/v0.1.17/ToonCar-linux-x86_64.tar.gz",
-      "bytes": 12336543,
-      "sha256": "d662f8e0a2c1ef5e5ca245d01a95e77339f1b96dfad2a9eb29a910e615f43207"
+      "url": "https://github.com/pangadula/tooncar-remake/releases/download/v0.1.18/ToonCar-linux-x86_64.tar.gz",
+      "bytes": 12349453,
+      "sha256": "f96ea6abdc95c4a29516966015e65378f45235849bbd91edb61256d81179494b"
     },
     "textures": {
       "file": "ToonCar-textures-4x.zip",
-      "url": "https://github.com/pangadula/tooncar-remake/releases/download/v0.1.17/ToonCar-textures-4x.zip",
+      "url": "https://github.com/pangadula/tooncar-remake/releases/download/v0.1.18/ToonCar-textures-4x.zip",
       "bytes": 284659124,
       "sha256": "9ea7a2dbf14a6d0500b54b325ca3d141ac046902bed3f71d3ed95a523142a9d1"
     },
     "android": {
       "file": "ToonCar-android-arm64.apk",
-      "url": "https://github.com/pangadula/tooncar-remake/releases/download/v0.1.17/ToonCar-android-arm64.apk",
+      "url": "https://github.com/pangadula/tooncar-remake/releases/download/v0.1.18/ToonCar-android-arm64.apk",
       "bytes": 13157557,
-      "sha256": "5cf39f30e58adfdfbb729712fc08cbf32426cc44693d9c6751ac0dc8c7de1cc6"
+      "sha256": "35ae31ab4744bad5879156d63a686adda7041dfd9de839ef304af73c217624d4"
     }
   },
   "repository": "pangadula/tooncar-remake",
-  "tag": "v0.1.17"
+  "tag": "v0.1.18"
 }
